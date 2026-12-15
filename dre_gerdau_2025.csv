@@ -1,0 +1,48 @@
+﻿DENOM_CIA,DT_REFER,CD_CONTA,DS_CONTA,VL_CONTA,MOEDA,ESCALA_MOEDA
+GERDAU S.A.,2025-12-31,3.01,Receita de Venda de Bens e/ou Serviços,69858532.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.02,Custo dos Bens e/ou Serviços Vendidos,-61891039.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.03,Resultado Bruto,7967493.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04,Despesas/Receitas Operacionais,-4228425.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.01,Despesas com Vendas,-782351.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.02,Despesas Gerais e Administrativas,-1338443.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.03,Perdas pela Não Recuperabilidade de Ativos,-1964504.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.04,Outras Receitas Operacionais,164476.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.04.01,Outras Receitas Operacionais,164476.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.04.02,Recuperação de empréstimos compulsórios Eletrobras,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.04.03,Ganhos pela não recuperabilidade de ativos financeiros,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.05,Outras Despesas Operacionais,-403225.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.05.01,Outras Despesas Operacionais,-392976.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.05.02,Ganhos e perdas em ativos mantidos para venda e vendas de participações em controladas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.05.03,(Perdas) Reversão pela não recuperabilidade de ativos financeiros,-10249.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.05.04,Resultado em operações com controlada e empresas controladas em conjunto,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.04.06,Resultado de Equivalência Patrimonial,95622.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.05,Resultado Antes do Resultado Financeiro e dos Tributos,3739068.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06,Resultado Financeiro,-1214621.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.01,Receitas Financeiras,904377.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.01.01,Receitas Financeiras,693610.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.01.02,Atualização de créditos tributários,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.01.03,"Variação cambial, líquida",210767.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.01.04,"Ganhos com instrumentos financeiros, líquido",0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.02,Despesas Financeiras,-2118998.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.02.01,Despesas Financeiras,-2073372.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.02.02,"Variação cambial, líquida",0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.02.03,"Perdas com instrumentos financeiros, líquido",-45626.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.06.02.04,Despesas na recompra de Bonds,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.07,Resultado Antes dos Tributos sobre o Lucro,2524447.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.08,Imposto de Renda e Contribuição Social sobre o Lucro,-1106009.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.08.01,Corrente,-1119427.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.08.02,Diferido,13418.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.09,Resultado Líquido das Operações Continuadas,1418438.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.10,Resultado Líquido de Operações Descontinuadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.10.01,Lucro/Prejuízo Líquido das Operações Descontinuadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.10.02,Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.11,Lucro/Prejuízo Consolidado do Período,1418438.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.11.01,Atribuído a Sócios da Empresa Controladora,1387020.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.11.02,Atribuído a Sócios Não Controladores,31418.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.99,Lucro por Ação - (Reais / Ação),0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.99.01,Lucro Básico por Ação,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.99.01.01,ON,0.69,REAL,MIL
+GERDAU S.A.,2025-12-31,3.99.01.02,PN,0.69,REAL,MIL
+GERDAU S.A.,2025-12-31,3.99.02,Lucro Diluído por Ação,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,3.99.02.01,ON,0.69,REAL,MIL
+GERDAU S.A.,2025-12-31,3.99.02.02,PN,0.69,REAL,MIL

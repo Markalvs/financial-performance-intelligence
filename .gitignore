@@ -1,0 +1,14 @@
+
+# Arquivos de dados originais compactados
+dfp_cia_aberta_2025.zip
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Configurações locais
+.vscode/

@@ -1,0 +1,71 @@
+﻿DENOM_CIA,DT_REFER,CD_CONTA,DS_CONTA,VL_CONTA,MOEDA,ESCALA_MOEDA
+GERDAU S.A.,2025-12-31,1,Ativo Total,81688175.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01,Ativo Circulante,28605081.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.01,Caixa e Equivalentes de Caixa,5929170.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.02,Aplicações Financeiras,445627.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.02.01,Aplicações Financeiras Avaliadas a Valor Justo através do Resultado,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.02.01.01,Títulos para Negociação,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.02.01.02,Títulos Designados a Valor Justo,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.02.02,Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.02.03,Aplicações Financeiras Avaliadas ao Custo Amortizado,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.03,Contas a Receber,4810640.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.03.01,Clientes,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.03.02,Outras Contas a Receber,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.04,Estoques,14731081.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.05,Ativos Biológicos,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.06,Tributos a Recuperar,1968060.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.06.01,Tributos Correntes a Recuperar,1968060.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.06.01.01,Créditos tributários,1282249.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.06.01.02,Imposto de renda/contribuição social a recuperar,685811.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.07,Despesas Antecipadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08,Outros Ativos Circulantes,720503.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08.01,Ativos Não-Correntes a Venda,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08.02,Ativos de Operações Descontinuadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08.03,Outros,720503.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08.03.01,Dividendos a receber,4981.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08.03.02,Valor justo de derivativos,36623.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08.03.03,Outros ativos circulantes,678899.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.01.08.03.04,Ativo mantido para venda,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02,Ativo Não Circulante,53083094.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01,Ativo Realizável a Longo Prazo,4539233.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.01,Aplicações Financeiras Avaliadas a Valor Justo através do Resultado,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.01.01,Títulos Designados a Valor Justo,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.02,Aplicações Financeiras Avaliadas a Valor Justo através de Outros Resultados Abrangentes,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.03,Aplicações Financeiras Avaliadas ao Custo Amortizado,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.04,Contas a Receber,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.04.01,Clientes,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.04.02,Outras Contas a Receber,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.05,Estoques,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.06,Ativos Biológicos,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.07,Tributos Diferidos,2561980.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.07.01,Imposto de Renda e Contribuição Social Diferidos,2561980.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.08,Despesas Antecipadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.09,Créditos com Partes Relacionadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.09.01,Créditos com Coligadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.09.03,Créditos com Controladores,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.09.04,Créditos com Outras Partes Relacionadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10,Outros Ativos Não Circulantes,1977253.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.01,Ativos Não-Correntes a Venda,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.02,Ativos de Operações Descontinuadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.03,Créditos tributários,1429324.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.04,Depósitos Judiciais,150893.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.05,Outros ativos não circulantes,387708.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.06,Gastos antecipados com plano de pensão,9328.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.07,Adiantamento para futuro investimento em participação societária,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.01.10.08,Valor justo de derivativos,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.02,Investimentos,3944474.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.02.01,Participações Societárias,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.02.01.01,Participações em Coligadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.02.01.04,Participações em Controladas em Conjunto,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.02.01.05,Outros Investimentos,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.02.02,Propriedades para Investimento,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.03,Imobilizado,31912295.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.03.01,Imobilizado em Operação,30640833.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.03.01.01,Imobilizado,30640833.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.03.02,Direito de Uso em Arrendamento,1271462.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.03.02.01,Arrendamento mercantil - direito de uso de ativos,1271462.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.03.03,Imobilizado em Andamento,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.04,Intangível,12687092.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.04.01,Intangíveis,691365.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.04.01.01,Contrato de Concessão,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,1.02.04.02,Goodwill,11995727.0,REAL,MIL

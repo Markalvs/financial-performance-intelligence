@@ -1,0 +1,60 @@
+﻿DENOM_CIA,DT_REFER,CD_CONTA,DS_CONTA,VL_CONTA,MOEDA,ESCALA_MOEDA
+GERDAU S.A.,2025-12-31,6.01,Caixa Líquido Atividades Operacionais,7987454.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01,Caixa Gerado nas Operações,9590066.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.01,Lucro líquido do período,1418438.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.02,Depreciação e amortização,3683585.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.03,Resultado em operações com controlada e empresas controladas em conjunto,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.04,Ganho por compra vantajosa,-41306.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.05,Equivalência patrimonial,-95622.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.06,"Variação cambial, líquida",-210767.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.07,"Perdas com instrumentos financeiros, líquido",45626.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.08,Benefícios pós-emprego,271217.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.09,Plano de incentivos de longo prazo,149210.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.10,Imposto de renda e contribuição social,1106009.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.11,Perda na alienação de imobilizado,75397.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.12,Perdas pela não recuperabilidade de ativos financeiros,10249.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.13,"(Reversão) Provisão de passivos tributários, cíveis, trabalhistas e ambientais, líquido",-40432.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.14,Receita de juros de aplicações financeiras,-166307.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.15,Despesa de juros sobre dívidas financeiras,1274472.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.16,"Provisão (Reversão) de ajuste ao valor líquido realizável de estoque, líquido",23472.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.17,Despesa de juros sobre arrendamento mercantil,122321.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.18,Recuperação de créditos tributários,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.19,Juros sobre mútuos com empresas ligadas,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.01.20,Perda pela não recuperabilidade de ativos,1964504.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02,Variações nos Ativos e Passivos,1102184.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.01,Redução de contas a receber,149592.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.02,Redução de estoques,956924.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.03,Redução de contas a pagar,-486382.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.04,Redução de outros ativos,197222.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.05,Redução de outros passivos,-203599.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.06,Recebimento de dividendos/juros sobre o capital próprio,235327.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.07,Aplicações financeiras,-362906.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.02.08,Resgate de aplicações financeiras,616006.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.03,Outros,-2704796.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.03.01,Pagamento de juros de empréstimos e financiamentos,-1461147.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.03.02,Pagamento de imposto de renda e contribuição social,-1121328.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.01.03.03,Pagamento de juros de arrendamento mercantil,-122321.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02,Caixa Líquido Atividades de Investimento,-7573666.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.01,Adições de imobilizado,-6681620.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.02,"Recebimento pela venda de imobilizado, investimento e intangíveis",69729.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.03,Adições de outros ativos intangíveis,-171221.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.04,Aumento de capital/Compra adicional de participação em empresa coligada e controlada em conjunto,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.05,Adiant. p/ futuro invest. em particip. societária em entidadecontabilizada pelo método de equival,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.06,Pagamento na aquisição de controle de empresa,-699118.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.07,Aumento de capital/Compra adicional de participação em empresa coligada e controlada em conjunto,-91436.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.02.08,Recompra de ações de empresa controlada em conjunto,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03,Caixa Líquido Atividades de Financiamento,-1716161.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.01,Pagamento de arrendamento mecantil,-487784.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.02,Dividendos e juros sobre o capital próprio pagos,-1285673.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.03,Compra de ações em tesouraria,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.04,Aumento de capital em controlada,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.05,Empréstimos e financiamentos obtidos,9221436.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.06,Pagamentos de empréstimos e financiamentos,-7994826.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.07,"Financiamentos com empresas ligadas, líquido",0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.08,Redução de capital de controlada,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.09,Compras de ações em tesouraria,-1169314.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.03.10,Aquisição de participação em controlada,0.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.04,Variação Cambial s/ Caixa e Equivalentes,-536270.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.05,Aumento (Redução) de Caixa e Equivalentes,-1838643.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.05.01,Saldo Inicial de Caixa e Equivalentes,7767813.0,REAL,MIL
+GERDAU S.A.,2025-12-31,6.05.02,Saldo Final de Caixa e Equivalentes,5929170.0,REAL,MIL
